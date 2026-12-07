@@ -1,7 +1,7 @@
 # Edi.Gravatar
 
 [![NuGet](https://img.shields.io/nuget/v/Edi.Gravatar.svg)](https://www.nuget.org/packages/Edi.Gravatar/)
-[![.NET](https://img.shields.io/badge/.NET-8.0%20%7C%209.0-blue.svg)](https://dotnet.microsoft.com/)
+[![.NET](https://img.shields.io/badge/.NET-10.0%20%7C%2011.0-blue.svg)](https://dotnet.microsoft.com/)
 
 ASP.NET Core Gravatar Image TagHelper for easily displaying Gravatar profile images in your web applications.
 
@@ -70,5 +70,5 @@ Add the TagHelper to your `_ViewImports.cshtml`:
 
 ## Requirements
 
-- .NET 8.0 or .NET 10.0
+- .NET 10.0 or .NET 11.0
 - ASP.NET Core
